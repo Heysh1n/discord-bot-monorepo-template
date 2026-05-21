@@ -1,0 +1,27 @@
+node_modules/
+RSB-DIST/
+dist/
+.env
+
+cache.json
+logs/
+.sfc*
+collected_*
+Share/rasberry/
+
+# Секреты
+.env
+.env.*
+# Логи и базы
+data/logs/*
+data/configs/*.yaml
+!data/configs/*.example.yaml
+*.db
+*.json
+
+# Сборка и модули
+node_modules
+dist
+.vscode
+.idea
+*.log
