@@ -1,0 +1,24 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      // Общие модули Share
+      "@share/*":        ["../Share/*"],
+      "@core/*":         ["../Share/core/*"],
+      "@modules/*":      ["../Share/modules/*"],
+
+      // Авто-маппинг локальных папок относительно текущего бота
+      "@src/*":          ["./src/*"],
+      "@config/*":       ["./src/config/*"],
+      "@config":         ["./src/config/config.ts"],
+      
+      "@client/*":       ["./src/events/client/*"],
+      "@collectors/*":   ["./src/events/collectors/*"],
+      "@services/*":     ["./src/events/services/*"],
+      
+      "@interactions/*": ["./src/interactions/*"],
+      "@models/*":       ["./src/models/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "../Share/**/*.ts"]
+}

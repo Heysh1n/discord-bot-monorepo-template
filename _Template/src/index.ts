@@ -24,7 +24,7 @@ import {
 
 initBotPaths('_Template');
 
-export const token = getToken('TOKEN_TEST');
+export const token = getToken('TOKEN1');
 
 let client: Client;
 

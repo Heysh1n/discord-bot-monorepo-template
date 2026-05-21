@@ -1,12 +1,10 @@
-const path = require('path');
-
 module.exports = {
-apps: [
+  apps: [
     {
       name: "_Template",
       script: "npx",
-      args: "tsx script.ts start _Template",
-      cwd: "Syndicate-Bots/_Template",
+      args: "tsx run-bots.ts start _Template",
+      cwd: __dirname,
       env: {
         NODE_ENV: "production"
       }
